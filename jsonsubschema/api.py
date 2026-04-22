@@ -59,8 +59,7 @@ def isSubschema(s1, s2):
 
 def meet(s1, s2):
     ''' Entry point for schema meet operation. '''
-    s1, s2 = prepare_operands(s1, s2)
-    return s1.meet(s2)
+    pass
 
 
 def join(s1, s2):

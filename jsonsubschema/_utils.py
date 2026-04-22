@@ -47,7 +47,7 @@ def is_num(i):
 
 
 def is_bool(i):
-    return isinstance(i, bool)
+    pass
 
 
 # def is_null(i):
@@ -232,22 +232,7 @@ def complement_of_string_pattern(s):
 
 
 def lcm(x, y):
-    bad_values = [None, ]  # I.inf, -I.inf]
-    if x in bad_values:
-        if y in bad_values:
-            return None
-        else:
-            return y
-    elif y in bad_values:
-        return x
-    else:
-        if is_int(x) and is_int(y):
-            return x * y / math.gcd(int(x), int(y))
-        else:
-            # import warnings
-            # with warnings.catch_warnings():
-            #     warnings.filterwarnings("ignore", category=DeprecationWarning)
-            return x * y / float_gcd(x, y)
+    pass
 
 
 def gcd(x, y):
@@ -333,14 +318,7 @@ def get_new_min_max_with_mulof(mn, mx, mulof):
     # and the largest y_max < y s.t. x_max % f = 0
     # for some factor f.
     #
-    if is_num(mulof) and mulof < mx:
-        if is_num(mn):
-            while mn % mulof != 0:
-                mn = mn + 1
-        if is_num(mx):
-            while mx % mulof != 0:
-                mx = mx - 1
-    return mn, mx
+    pass
 
 
 def is_interval_finite(i):

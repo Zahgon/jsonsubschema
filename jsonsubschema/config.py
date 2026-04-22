@@ -18,8 +18,7 @@ def set_json_validator_version(v=jsonschema.Draft4Validator):
     ''' Currently, our subtype checking supports json schema draft 4 only,
         so VALIDATOR should not changed.
         We prodive the method for future support of other json schema versions. '''
-
-    this.VALIDATOR = v
+    pass
 
 
 # API to set print debugging info?
